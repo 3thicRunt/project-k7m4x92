@@ -400,6 +400,58 @@ const searchIndex = [
 
     { nome: "Leitor de Placas Tristar 5", link: "paginas/tristar5.html", categoria: "Equipamento", keywords: ["leitor de placas", "multiplacas", "microplacas", "absorvancia", "espectro", "espectrofoto", "fluorescencia", "uv", "uv-vis", "luminescencia", "berthold", "tristar"] },
 
+    {
+        nome: "Liofilizador Savant Modulyo",
+        link: "paginas/modulyo.html",
+        categoria: "Equipmento",
+        keywords: [
+            "freeze dryer",
+            "freeze drying",
+            "freeze-drying",
+            "lyophilizer",
+            "lyophilisation",
+            "lyophilization",
+            "vacuum drying",
+            "sublimation",
+            "sample drying",
+            "sample preservation",
+            "sample preparation",
+            "biological samples",
+            "microbial cultures",
+            "microorganisms",
+            "microalgae",
+            "biomass",
+            "extracts",
+            "metabolites",
+            "heat-sensitive samples",
+            "water removal",
+            "frozen samples",
+            "vacuum",
+            "ice condenser",
+            "Savant",
+            "Modulyo",
+            "Edwards",
+            "liofilizador",
+            "liofilização",
+            "liofilizacao",
+            "secagem por congelação",
+            "secagem por congelamento",
+            "secagem a vácuo",
+            "sublimação",
+            "preparação de amostras",
+            "conservação de amostras",
+            "preservação de amostras",
+            "amostras biológicas",
+            "culturas microbianas",
+            "microrganismos",
+            "microalgas",
+            "biomassa",
+            "extratos",
+            "metabolitos",
+            "amostras termossensíveis", "remoção de água", "amostras congeladas", "vácuo", "condensador de gelo", "Savant", "Modulyo", "Edwards"
+        ] 
+    },
+
     { nome: "Máquina de Gelo Fiocchetti BF80A", link: "paginas/pgsice.html", categoria: "Equipamento", keywords: ["gelo", "maquina de gelo", "máquina de gelo", "gelo em flocos", "gelo granular", "flake ice", "ice maker", "producao de gelo", "produção de gelo", "68 kg", "arrefecimento", "conservacao de amostras", "conservação de amostras", "laboratorio", "laboratório", "investigacao", "investigação", "Fiocchetti", "BF80A"] },
 
     { nome: "Mufla Thermolyne F6020C-33", link: "paginas/f6020c.html", categoria: "Equipamento", keywords: ["mufla", "forno mufla", "forno", "forno de laboratorio", "forno de laboratório", "calcinacao", "calcinação", "incineracao", "incineração", "tratamento termico", "tratamento térmico", "aquecimento", "cinzas", "materia organica", "matéria orgânica", "analise gravimetrica", "análise gravimétrica", "Thermolyne", "F6020C-33"] },
@@ -433,6 +485,7 @@ const searchIndex = [
     //ANALISES
     { nome: "Análise Elementar CHNS", link: "paginas/a-chns.html", categoria: "Análise", keywords: ["carbono", "nitrogenio", "enxofre", "hidrogenio", "elemental", "flashsmart", "elementar"] },
     { nome: "Análise Elementar Oxigénio", link: "paginas/a-oxigen.html", categoria: "Análise", keywords: ["oxigenio", "elemental", "flashsmart", "elementar"] },
+    { nome: "Análise Elementar Carbono Orgânico Total (TOC)", link: "paginas/a-toc.html", categoria: "Análise", keywords: ["carbono", "organico", "orgânico", "toc", "carbono organico total", "flashsmart", "elementar"] },
 
     //TECNICOS
     { nome: "Margarida Ramires", link: "paginas/margarida.html", categoria: "Técnico", keywords: ["tecnico", "tecnica"]},
@@ -441,6 +494,7 @@ const searchIndex = [
     //DOCUMENTACAO
     { nome: "Análises Disponíveis", link: "paginas/analises.html", categoria: "Página" },
     { nome: "Manuais de Equipamentos", link: "paginas/manuais.html", categoria: "Página", keywords: ["manuais", "datasheet", "documentos"] },
+    { nome: "Stocks de Reagentes", link: "paginas/rstock.html", categoria: "Página", keywords: ["stocks", "reagentes", "químicos", "produtos", "inventário", "estoque", "inventário de reagentes"] },
 ];
 
 

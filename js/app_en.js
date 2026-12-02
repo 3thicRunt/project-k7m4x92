@@ -386,6 +386,58 @@ const searchIndex = [
 
     { nome: "FlashSmart Elemental Analyzer", link: "paginas/flashsmart.html", categoria: "Equipment", keywords: ["elemental", "chns", "carbon", "hydrogen", "nitrogen", "sulfur", "oxygen", "elemental", "thermo scientific", "thermo fisher"] },
 
+    {
+        nome: "Savant Modulyo Freeze Dryer",
+        link: "paginas/modulyo.html",
+        categoria: "Equipment",
+        keywords: [
+            "freeze dryer",
+            "freeze drying",
+            "freeze-drying",
+            "lyophilizer",
+            "lyophilisation",
+            "lyophilization",
+            "vacuum drying",
+            "sublimation",
+            "sample drying",
+            "sample preservation",
+            "sample preparation",
+            "biological samples",
+            "microbial cultures",
+            "microorganisms",
+            "microalgae",
+            "biomass",
+            "extracts",
+            "metabolites",
+            "heat-sensitive samples",
+            "water removal",
+            "frozen samples",
+            "vacuum",
+            "ice condenser",
+            "Savant",
+            "Modulyo",
+            "Edwards",
+            "liofilizador",
+            "liofilização",
+            "liofilizacao",
+            "secagem por congelação",
+            "secagem por congelamento",
+            "secagem a vácuo",
+            "sublimação",
+            "preparação de amostras",
+            "conservação de amostras",
+            "preservação de amostras",
+            "amostras biológicas",
+            "culturas microbianas",
+            "microrganismos",
+            "microalgas",
+            "biomassa",
+            "extratos",
+            "metabolitos",
+            "amostras termossensíveis", "remoção de água", "amostras congeladas", "vácuo", "condensador de gelo", "Savant", "Modulyo", "Edwards"
+        ] 
+    },
+
     { nome: "DGPS Trimble R6", link: "paginas/tr6.html", categoria: "Equipment", keywords: ["gps", "topography", "geolocation", "trimble"] },
 
     { nome: "Gyrozen GZ-2236R Centrifuge", link: "paginas/gyrozen.html", categoria: "Equipment", keywords: ["centrifuge", "centrifugation", "sample separation", "samples", "biomass", "sediments", "Falcon tubes", "50 mL Falcon", "250 mL bottles", "50 mL", "250 mL", "refrigerated", "refrigeration", "phase separation", "Gyrozen", "GZ-2236R"] },
@@ -435,6 +487,7 @@ const searchIndex = [
     
     //ANALYSES
     { nome: "CHNS Elemental Analysis", link: "paginas/a-chns.html", categoria: "Analysis", keywords: ["carbon", "nitrogen", "sulfur", "hydrogen", "elemental", "flashsmart", "elemental"] },
+    { nome: "Total Organic Carbon (TOC) Analysis", link: "paginas/a-toc.html", categoria: "Analysis", keywords: ["carbon", "organic", "toc", "total organic carbon", "flashsmart", "elemental"] },
     { nome: "Oxygen Elemental Analysis", link: "paginas/a-oxigen.html", categoria: "Analysis", keywords: ["oxygen", "elemental", "flashsmart", "elemental"] },
 
     //TECHNICIANS
@@ -442,8 +495,9 @@ const searchIndex = [
     { nome: "Rodrigo Borges", link: "paginas/rodrigo.html", categoria: "Technician", keywords: ["technician", "staff"]},
     
     //DOCUMENTATION
-    { nome: "Available Analyses", link: "paginas/analises.html", categoria: "Page" },
+    { nome: "Available Analysis", link: "paginas/analises.html", categoria: "Page" },
     { nome: "Equipment Manuals", link: "paginas/manuais.html", categoria: "Page", keywords: ["manuals", "datasheet", "documents"] },
+    { nome: "Reagent Stocks", link: "paginas/rstock.html", categoria: "Page", keywords: ["stocks", "reagents", "chemicals", "products", "inventory", "stock", "reagent inventory"] },
 ];
 
 
