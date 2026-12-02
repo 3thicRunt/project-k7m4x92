@@ -8,7 +8,8 @@ const equipamentosAgendamento = {
     ovf: { pt: "Estufa de circulação forçada Labbox OVF", en: "Labbox OVF forced-air oven" },
     f6020c: { pt: "Mufla Thermolyne F6020C-33", en: "Thermolyne F6020C-33 muffle furnace" },
     cfxopus: { pt: "Real-Time PCR Bio-Rad CFX Opus", en: "Bio-Rad CFX Opus Real-Time PCR" },
-    chemidoc: { pt: "Scan de Géis Bio-Rad ChemiDoc", en: "Bio-Rad ChemiDoc Gel Imaging System" }
+    chemidoc: { pt: "Scan de Géis Bio-Rad ChemiDoc", en: "Bio-Rad ChemiDoc Gel Imaging System" },
+    modulyo: { pt: "Liofilizador Savant Modulyo", en: "Savant Modulyo Freeze-Dryer" }
 };
 
 const formAgendamento = document.getElementById("form-agendamento");
