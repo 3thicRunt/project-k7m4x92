@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic Information -->
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Análise Silica</title>
+    <meta name="description" content="CIMA EquipmentHUB - Centre for Marine and Environmental Research">
+    <meta name="author" content="CIMA">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../icons/cimalg.ico">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+        }
+    </script>
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+    <header>
+
+        <div class="logo">
+            <!-- Logo -->
+            <a href="../index.html">
+                <img src="../images/cimalogo.png" alt="CIMA Logo">
+            </a>
+        </div>
+
+        <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navbar" id="navbar">
+
+            <ul class="menu">
+                <li class="menu-actions">
+                    <div class="search-mini" id="search-mini">
+                        <button type="button" class="search-icon-btn" id="search-icon-btn" aria-label="Pesquisar">
+                            <svg viewBox="0 0 24 24" width="18" height="18">
+                                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <input type="text" class="search-mini-input" id="search-mini-input" placeholder="Pesquisar...">
+                        <div class="search-mini-results" id="search-mini-results"></div>
+                    </div>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" 
+                            fill="none" stroke="currentColor" stroke-width="2" 
+                            stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <a href="../EN/paginas/a-silica.html" class="lang-switch">EN</a>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Equipamentos ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../paginas/equipment.html">Todos os Equipamentos</a></li>
+                        <li><a href="../paginas/eanalitico.html">Equipamentos Analíticos</a></li>
+                        <li><a href="../paginas/elab.html">Equipamentos de Laboratório</a></li>
+                        <li><a href="../paginas/ecampo.html">Equipamentos de Campo</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Técnicos ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../paginas/margarida.html">Margarida Ramires</a></li>
+                        <li><a href="../paginas/rodrigo.html">Rodrigo Borges</a></li>
+                    </ul>
+                </li>
+
+
+                <li class="dropdown">
+                    <a href="#">Documentação ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../paginas/analises.html">Análises</a></li>
+                        <li><a href="../paginas/manuais.html">Manuais de Equipamentos</a></li>
+                        <li><a href="../paginas/rstock.html">Stocks de Reagentes</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- MAIN CONTENT -->
+    <!-- ========================= -->
+    <main>
+        <nav class="breadcrumbs">
+            <a href="../index.html">Início</a>
+            <span class="separator">›</span>
+            <a href="../paginas/analises.html">Análises</a>
+            <span class="separator">›</span>
+            <span class="current">Análise Silica</span>
+        </nav>
+        <!-- Hero Section -->
+        <section class="hero">
+
+                <div class="hero-content">
+
+                    <div class="equipment-description">
+
+                        <h1>Análise Silica</h1>
+
+
+                        <div class="equipment-layout">
+                            <div class="infobox">
+                                <img src="../images/a-silica.png" alt="Silica">
+    
+                                <table class="infobox-table">
+                                    <tr>
+                                        <th colspan="2">Análise Silica</th>
+                                    </tr>
+                                    <tr>
+                                        <td class="label">Método:</td>
+                                        <td>Reação colorimétrica e leitura espectrofotométrica</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="label">Equipamento:</td>
+                                        <td><a href="SEAL_AQ400.html">Analizador SEAL AQ400</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="label">Técnico:</td>
+                                        <td><a href="../paginas/rodrigo.html">Rodrigo Borges</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="label">Tempo Médio:</td>
+                                        <td>1 dia</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="label">Quantidade de Amostra:</td>
+                                        <td>2 mL por replicado</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="label">Número mínimo de amostras:</td>
+                                        <td>15 (45 replicados)</td>
+                                    </tr>
+                                </table>
+                            </div>
+
+                            <div class="equipment-text">
+
+                                <p>
+                                    A determinação de Sílica permite a quantificação da concentração de sílica reativa presente numa amostra, sendo realizada através de análise colorimétrica automatizada no analisador discreto SEAL AQ400. A técnica baseia-se na reação da sílica reativa com molibdato de amónio, em meio ácido, formando um complexo amarelo de molibdossilicato. Este complexo é posteriormente reduzido pela adição de ácido 4-amino-3-hidroxi-1-naftalenossulfónico, originando um complexo de coloração azul (azul de silicomolibdénio). A intensidade da coloração desenvolvida é proporcional à concentração de sílica reativa presente na amostra, sendo determinada por medição fotométrica a 660 nm. O sistema permite a análise automatizada de múltiplas amostras, assegurando elevada precisão, exatidão e reprodutibilidade.
+                                </p>
+                        
+                                <p>
+                                    A determinação de Sílica constitui um parâmetro importante na caracterização da qualidade da água e na avaliação dos processos biogeoquímicos do silício, sendo amplamente utilizada na análise de águas superficiais, águas subterrâneas, águas marinhas, águas residuais e extratos aquosos de solos e sedimentos. Os resultados obtidos permitem avaliar a disponibilidade de silício biologicamente assimilável, monitorizar a dinâmica deste elemento nos sistemas aquáticos e estudar a sua influência na produtividade primária, particularmente no crescimento e desenvolvimento de diatomáceas. A sua determinação é também relevante em estudos de ecologia aquática, ciclos biogeoquímicos, produtividade fitoplanctónica, monitorização ambiental e avaliação da qualidade da água.
+                                </p>
+
+                                
+                                <details>
+                                    <summary>Preparação da Amostra</summary>
+                                    
+                                    <h2></h2>
+
+                                    <p>As amostras devem ser filtradas antes da análise para remover partículas em suspensão que possam interferir no resultado. A especificidade do filtro é indiferente, desde que seja adequada para a remoção de partículas de tamanho adequado.</p>
+
+                                </details>
+                                
+                                <details>
+                                    <summary>
+                                    Específicações da Análise: 
+                                    </summary>
+
+                                    <table class="spec-table">
+                                        <tr>
+                                            <td class="label">Método:</td>
+                                            <td>SEAL Analytical SEA-122-C Rev. 1 (Água do Mar)
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="label">Nutriente Analisado:</td>
+                                            <td>Silica</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="label">Intervalo de Quantificação:</td>
+                                            <td>0.1 - 10.0 mg SiO₂/L ou 1.66 - 166.4 µM (Água do Mar)</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="label">Reagentes:</td>
+                                            <td>Ácido 4-amino-3-hidróxi-1-naftalenesulfónico, Molibdato de Amoníaco Tetrahidratado, Ácido Clorídrico, Ácido Oxálico Dihidrato, Cloreto de Sódio, Hidróxido de Sódio, Metasilicato de Sódio Anídro, Sulfito de Sódio</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="label">Soluções de Reação:</td>
+                                            <td>Ácido Clorídrico, Molibdato de Amoníaco, Ácido Oxálico, Agente de Redução</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="label">Comprimento de Onda:</td>
+                                            <td>660 nm</td>
+                                        </tr>
+                                        
+                                        <tr>
+                                            <td class="label">Número de Replicados Recomendado:</td>
+                                            <td>3</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="label">Tempo médio por corrida:</td>
+                                            <td>2 horas</td>
+                                        </tr>
+                                    </table>
+                                    
+                                </details>
+
+                                <details>
+                                    <summary>
+                                    Limites de Deteção / Quantificação:
+                                    </summary>
+
+                                    <table class="spec-table2">
+
+                                        <tr>
+                                            <th>Amostra</th>
+                                            <th>LOD</th>
+                                            <th>LOQ</th>
+                                        </tr>
+                                        <tr>
+                                            <td>Água do Mar</td>
+                                            <td>0.01 mg SiO₂/L ou 0.17 µM</td>
+                                            <td>0.1 mg SiO₂/L ou 1.66 µM</td>
+                                        </tr>
+
+                                    </table>
+
+
+                                </details>
+
+                                <details>
+                                    <summary>Resultados Fornecidos</summary>
+                                    
+                                        <ul>
+                                            <li> Concentração de Silica em mg N/L ou µM</li>
+                                            <li> Curva de calibração em mg N/L ou µM</li>
+                                            <li> Média e desvio padrão</li>
+                                            <li> Absorvâncias brutas (se solicitado)</li>
+                                        </ul>
+                                </details>
+
+                                <details>
+                                    <summary>Tipos de Amostra</summary>
+
+                                        <ul>
+                                            <li>Águas superficiais</li>
+                                            <li>Águas subterrâneas</li>
+                                            <li>Águas residuais</li>
+                                            <li>Efluentes</li>
+                                            <li>Águas marinhas</li>
+                                            <li>Extratos de solos e sedimentos</li>
+                                        </ul>
+                                    </details>
+
+                                <details>
+                                    <summary>
+                                        Documentos:
+                                    </summary>
+                                    <h1></h1>
+                                    <p>Não há, atualmente, documentos disponíveis para esta análise.</p>
+                                </div>
+
+                                </details>
+
+                            </div>
+
+                    </div>
+                </div>
+
+        </section>
+
+        <!-- Search -->
+        <section id="search">
+
+        </section>
+
+        <!-- Equipment Categories -->
+        <section id="categories">
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section id="statistics">
+
+        </section>
+
+        <!-- Latest News -->
+        <section id="news">
+
+        </section>
+
+    </main>
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+    <footer>
+        <div class="footer-content">
+
+            <div class="footer-logos">
+                <img src="../images/cimafooter_preto.png" alt="CIMA" class="logo-light">
+                <img src="../images/cimafooter_branco.png" alt="CIMA" class="logo-dark">
+
+                <img src="../images/arnetfooter_preto.png" alt="ARNET" class="logo-light">
+                <img src="../images/arnetfooter_branco.png" alt="ARNET" class="logo-dark">
+
+                <img src="../images/ualgfooter_preto.png" alt="Universidade do Algarve" class="logo-light">
+                <img src="../images/ualgfooter_branco.png" alt="Universidade do Algarve" class="logo-dark">
+            </div>
+
+            <div class="footer-year">
+              <p>© 2026</p>
+         </div>
+
+        </div>
+
+    <div class="footer-credit">
+            <p>Desenvolvido por Rodrigo Borges</p>
+        </div>
+    </footer>
+
+    <div id="lightbox-overlay" class="lightbox-overlay">
+        <img src="" alt="" id="lightbox-img" class="lightbox-img">
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../js/app.js"></script>
+
+</body>
+
+</html>
